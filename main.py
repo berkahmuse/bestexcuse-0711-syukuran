@@ -6,6 +6,7 @@ of the fourteen final_FINAL files was the one lying.
 
 import os
 
+# Fourteen finals, one honest file, three days of archaeology.
 WORDS = (
     "The work was done Monday; I just needed three days to find "
     "which of my fourteen final_FINAL files was lying."
